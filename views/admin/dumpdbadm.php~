@@ -1,0 +1,12 @@
+Files out:
+
+<?php
+$listFiles = scandir($saveDir);
+foreach ($listFiles as $file) 
+{
+      if(!($file=="."||$file==".."))
+      {
+            echo "<a href='/../_reports/$file'> $file </a><br>";
+      }
+}
+      

@@ -1,0 +1,22 @@
+<?php
+
+include "../includes/globalfunc.php";
+include "../includes/classes.php";
+readSettings();
+global $saveDir;
+if(substr(PHP_OS, 0, 3) == "WIN") $saveDir = "C:\Users\danny\Documents\NetBeansProjects\ichit\_reports\\";
+else $saveDir = "/var/www/_reports/";
+
+$yesterday = date("Y-m-d", strtotime ('-1 day'));
+$yesterday .= " 00:00:00";
+$currentDate = date("Y-m-d 00:00:00");
+    $dtg = date(DATE_FORMAT);
+    $reportTitle = "Complete Journal as at $dtg";
+    $fileName = "$dtg-journalexport";
+    $query =  "SELECT event_types.event_description, members.last_name, products.product_name, journal.timestamp, journal.value, journal.comment  FROM journal "
+            . "LEFT JOIN event_types ON journal.event_type=event_types.event_type "
+            . "LEFT JOIN members ON journal.member_id=members.member_id "
+            . "LEFT JOIN products ON journal.product_id=products.product_id "
+            . "WHERE timestamp > '$yesterday'";
+            echo $query;
+     $fullFilename= generateReport($reportTitle, $fileName, $query);

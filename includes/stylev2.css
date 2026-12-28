@@ -1,0 +1,336 @@
+    body {
+        text-align: center;
+        background: white;
+        color: black;
+        font-family: helvetica;
+        font-size: 2em;
+        }
+        
+    input {
+      background: #FFFFFF;
+      color: #5050FF;
+      padding: 10px;
+      border: 2px solid #4040FF;
+      border-bottom:6px solid #4040FF;
+      border-right: 7px solid #4040FF;
+      border-radius: 20px;
+
+      margin: 1px;
+      text-align: left;
+      float: left;
+      margin-left: 5%;
+      margin-right: 5%;
+      margin-top: 10px;
+      width:90%;
+      font-size: 2em;
+      height: auto;
+    }
+    .submit{
+      background: white;
+      color: white;
+      padding: 10px;
+      border: 5px solid #4040FF;
+      border-radius: 20px;
+      margin: 4px;
+      text-align: left;
+      height:30px;
+      float: left;
+      margin-left: 5%;
+      margin-right: 5%;
+      margin-top: 10px;
+      width:90%;
+      font-size: 2em;
+      height: auto;
+    }
+   
+    input[type='checkbox'] {
+        zoom:6.0;
+       margin-top:0;
+    }
+    h1 {
+        text-align: center;
+        font-family: helvetica;
+        font-size: 2.1em;
+    }
+    h2 {
+        text-align: center;
+        font-family: helvetica;
+        font-size: 2em;
+    }
+    p {
+        text-align: center;
+        font-size:1em;
+    }
+    
+    .header{
+        height:7%;
+        position: fixed;
+        left: 0px;
+        top: 0px;
+        width: 100%;
+        /*background: linear-gradient(top left, black , #8F8F8F);
+        background: -webkit-linear-gradient(top , black , #8F8F8F);
+        background: -moz-linear-gradient(top , black , #8F8F8F);*/
+        background: #4040FF;
+        color: #E0E0FF;
+        text-align: center;
+        border-bottom: 2 solid blue;
+        
+    }
+    .header h1 {
+    	position: absolute;
+    	left: 14%;
+    	text-align:left;
+    	top: -15%;
+    }
+    img {
+    	inline:	auto;
+    	align: left;
+    }
+    .footer{
+        height: 8%;
+        position: fixed;
+        left: 0px;
+        bottom: 0px;
+        width: 100%;
+        background: rgb(60,60,60);
+        text-align: center;
+        color: white;
+        background: #4040FF;
+        border-top: 2px solid #0000FF;
+        
+    
+    }
+    .display {
+        padding: 0;
+        height:85%;
+        position: fixed;
+        top: 7%;
+        left: 0px;
+        width: 100%;
+        overflow-y: auto;
+        overflow-x: hidden;
+        background: white;
+        text-align: center;
+        color: Blue;
+        font-size: xx-large;
+        border-top: 2px solid #0000FF;
+        display: inline-block;
+    }
+    table{
+        float: none;
+        width: 90%;
+        margin-left:5%;
+        font-size: 1em;
+    }
+    select{
+      background: rgb(133,133,133);
+      color: white;
+      padding: 10px;
+      border: 7px rgb(133,133,133);
+      border-radius: 15px;
+      margin: 1px;
+      text-align: center;
+      height:80px;
+      float: left;
+      margin-left: 5%;
+      margin-right: 5%;
+      margin-top: 10px;
+      width:90%;
+      font-size: 1.2em;
+     
+      
+    }
+    .innerwindow {
+        position: absolute;
+        width: 90%;
+        left:5%;
+        height: 70%;
+        top: 10%;
+        background: rgb(133,133,133);
+        border: 3px solid black;
+        padding:0;
+        overflow-y: auto; 
+        display: inline;
+      }
+    
+    .listitem1 {
+        position: relative;
+        width:100%;
+        height: auto;
+        background: white;
+        color: black;
+        text-align: center;
+        border: 1px;
+        font-size: large;
+    }
+ 
+    .listitem2 {
+        position: relative;
+        width:100%;
+        height: auto;
+        background: rgb(133,133,133);
+        color: black;
+        text-align: center;
+        border: 1px;
+        font-size: large;
+    }
+    .listitemgreen {
+        position: relative;
+        width:100%;
+        height: auto;
+        background: rgb(0,222,0);
+        color: black;
+        text-align: center;
+        border: 1px;
+        font-size: large;
+    }
+    .listheader {
+        position: relative;
+        width:100%;
+        height: auto;
+        background: rgb(0,0,0);
+        color: white;
+        font-style: oblique;
+        text-align: center;
+    }
+    .message {
+        position: fixed;
+        left:0;
+        right: 0;
+        margin-left: auto;
+        margin-right: auto;
+        top: 40%;
+        width: 70%;
+        height: auto;
+        background:  rgba(255,255,255,1);
+        border: 10px black solid;
+        border-radius: 30px;
+        color: black;
+        font-size:  1.5em;
+        text-align:center;
+        z-index:100;
+        white-space: pre-line;
+       
+    }
+    
+    .footerbutton {
+      background: White;
+      color: #4040FF;
+      padding: 10px;
+      border-radius: 20px;
+      margin: 1px;
+      text-align: left;
+      height:30px;
+      margin-left: 2.5%;
+      margin-right: 2.5%;
+      margin-top: 10px;
+      width:45%;
+      font-size: 2em;
+      height: 80%;
+    }
+    
+    .tables {
+	margin:0px;padding:0px;
+	width:100%;
+	border:1px solid #000000;
+	
+	-moz-border-radius-bottomleft:0px;
+	-webkit-border-bottom-left-radius:0px;
+	border-bottom-left-radius:0px;
+	
+	-moz-border-radius-bottomright:0px;
+	-webkit-border-bottom-right-radius:0px;
+	border-bottom-right-radius:0px;
+	
+	-moz-border-radius-topright:0px;
+	-webkit-border-top-right-radius:0px;
+	border-top-right-radius:0px;
+	
+	-moz-border-radius-topleft:0px;
+	-webkit-border-top-left-radius:0px;
+	border-top-left-radius:0px;
+}.tables table{
+    border-collapse: collapse;
+        border-spacing: 0;
+	width:100%;
+	height:100%;
+	margin:0px;padding:0px;
+}.tables tr:last-child td:last-child {
+	-moz-border-radius-bottomright:0px;
+	-webkit-border-bottom-right-radius:0px;
+	border-bottom-right-radius:0px;
+}
+.tables table tr:first-child td:first-child {
+	-moz-border-radius-topleft:0px;
+	-webkit-border-top-left-radius:0px;
+	border-top-left-radius:0px;
+}
+.tables table tr:first-child td:last-child {
+	-moz-border-radius-topright:0px;
+	-webkit-border-top-right-radius:0px;
+	border-top-right-radius:0px;
+}.tables tr:last-child td:first-child{
+	-moz-border-radius-bottomleft:0px;
+	-webkit-border-bottom-left-radius:0px;
+	border-bottom-left-radius:0px;
+}.tables tr:hover td{
+	
+}
+.tables tr:nth-child(odd){ background-color:#b2b2b2; }
+.tables tr:nth-child(even)    { background-color:#ffffff; }.tables td{
+	vertical-align:middle;
+	border:1px solid #000000;
+	border-width:0px 1px 1px 0px;
+	text-align:center;
+	padding:0px;
+	font-size:1em;
+	font-family:Arial;
+	font-weight:normal;
+	color:#000000;
+}.tables tr:last-child td{
+	border-width:0px 1px 0px 0px;
+}.tables tr td:last-child{
+	border-width:0px 0px 1px 0px;
+}.tables tr:last-child td:last-child{
+	border-width:0px 0px 0px 0px;
+}
+.tables tr:first-child td{
+   background:-o-linear-gradient(bottom, #000000 5%, #000000 100%);	
+     background:-webkit-gradient( linear, left top, left bottom, color-stop(0.05, #000000), color-stop(1, #000000) );
+	background:-moz-linear-gradient( center top, #000000 5%, #000000 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr="#000000", endColorstr="#000000");	
+   background: -o-linear-gradient(top,#000000,000000);
+
+	background-color:#000000;
+	border:0px solid #000000;
+	text-align:center;
+	border-width:0px 0px 1px 1px;
+	font-size:1em;
+	font-family:Arial;
+	font-weight:bold;
+	color:#ffffff;
+}
+.tables tr:first-child:hover td{
+	background:-o-linear-gradient(bottom, #000000 5%, #000000 100%);	background:-webkit-gradient( linear, left top, left bottom, color-stop(0.05, #000000), color-stop(1, #000000) );
+	background:-moz-linear-gradient( center top, #000000 5%, #000000 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr="#000000", endColorstr="#000000");	background: -o-linear-gradient(top,#000000,000000);
+
+	background-color:#000000;
+}
+.tables tr:first-child td:first-child{
+	border-width:0px 0px 1px 0px;
+}
+.tables tr:first-child td:last-child{
+	border-width:0px 0px 1px 1px;
+}
+
+.tables tr.yellow {
+    background-color: #FFFF80;
+}
+.tables tr.red {
+    background-color: #FF8080;
+}
+.tables tr.green {
+    background-color: #8AFF80;
+}
